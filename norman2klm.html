@@ -1,27 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <title>Norman vs. GOMS vs. KLM – Cognitive Models</title>
 
   <style>
-    /* Minimal styling allowed in Lab 01: color only */
-    .row-norman { background-color: #fff3cd; } /* warm amber */
-    .row-goms   { background-color: #e7f3ff; } /* light blue */
-    .row-klm    { background-color: #e9f7ef; } /* light green */
+    /* Minimal styling allowed in Lab 01 */
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .row-norman {
+      background-color: #fff3cd;
+    }
+
+    /* warm amber */
+    .row-goms {
+      background-color: #e7f3ff;
+    }
+
+    /* light blue */
+    .row-klm {
+      background-color: #e9f7ef;
+    }
+
+    /* light green */
 
     .key-takeaway {
       background-color: #fff3cd;
-      padding: 0.5em;
     }
   </style>
 </head>
+
 <body>
 
   <!-- Page header -->
   <header>
     <h1>Norman vs. GOMS vs. KLM</h1>
-    <p>Model-based evaluation and cognitive models (Dix et al., Chapter 12)</p>
+    <p>Model-based evaluation and cognitive models (Dix et al., <strong>Chapter 3 &amp; 12</strong>)</p>
   </header>
 
   <!-- Primary navigation -->
@@ -32,6 +49,8 @@
       <li><a href="contact.html">Contact</a></li>
       <li><a href="analysis.html">Interaction Analysis</a></li>
       <li><a href="norman2klm.html" aria-current="page">Norman–GOMS–KLM</a></li>
+      <li><a href="solutions.html">Week 1–4 Solutions</a></li>
+      <li><a href="practice.html">Practice</a></li>
       <li><a href="assignment01.html">Lab 01 Rules</a></li>
 
     </ul>
@@ -62,8 +81,8 @@
           <tr class="row-norman">
             <th scope="row">Norman</th>
             <td>Cognitive / descriptive</td>
-            <td>Understanding, errors, feedback, gulfs</td>
-            <td>❌ Nothing (no performance prediction)</td>
+            <td>Understanding, errors, feedback, gulfs (Execution/Evaluation)</td>
+            <td>❌ Nothing (no performance prediction). <em>Ref: Ch. 3, Section 3.2.2</em></td>
           </tr>
 
           <tr class="row-goms">
@@ -91,6 +110,7 @@
         The Keystroke-Level Model (KLM) decomposes the <strong>execution phase</strong>
         of interaction into a small set of primitive operators. KLM assumes the user
         is expert and that the method has already been chosen.
+        (<em>Dix et al., Section 12.5.1</em>)
       </p>
 
       <table border="1">
@@ -227,4 +247,5 @@ H[mouse] M P B[LEFT]
   </footer>
 
 </body>
+
 </html>

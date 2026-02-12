@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <!-- Character encoding for consistent rendering -->
   <meta charset="UTF-8">
@@ -8,12 +9,18 @@
   <title>Interaction Analysis – Norman vs. GOMS</title>
 
   <style>
-    /* Minimal styling (Lab 01 allowed): highlight rows where Norman and GOMS directly correspond */
+    /* Minimal styling (Lab 01 allowed) */
+    body {
+      font-family: Arial, sans-serif;
+    }
+
     .norman-goms-match {
-      background-color: #fff3cd; /* warm, subtle amber */
+      background-color: #fff3cd;
+      /* warm, subtle amber */
     }
   </style>
 </head>
+
 <body>
 
   <!-- Page header: identifies topic and context -->
@@ -32,6 +39,8 @@
       <!-- Current page indicated for screen reader orientation -->
       <li><a href="analysis.html" aria-current="page">Interaction Analysis</a></li>
       <li><a href="norman2klm.html">Norman–GOMS–KLM</a></li>
+      <li><a href="solutions.html">Week 1–4 Solutions</a></li>
+      <li><a href="practice.html">Practice</a></li>
       <li><a href="assignment01.html">Lab 01 Rules</a></li>
     </ul>
   </nav>
@@ -90,7 +99,8 @@
 
               <strong>Note:</strong> GOMS typically models a single dominant method for simple, routine tasks.<br><br>
 
-              If multiple methods were modeled, Selection Rules would formally encode the choice logic that Norman lumps under “Planning.”<br><br>
+              If multiple methods were modeled, Selection Rules would formally encode the choice logic that Norman lumps
+              under “Planning.”<br><br>
 
               User implicitly prefers quick toggle over Settings due to efficiency.
             </td>
@@ -108,7 +118,8 @@
               ✅ <strong>Conceptual Match</strong><br>
               Both models represent high-level action planning.<br><br>
 
-              Norman’s “Plan” is realized as the GOMS “Method.” The choice aspect is implicit in GOMS for simple cases, explicit as Selection Rules for complex ones.<br><br>
+              Norman’s “Plan” is realized as the GOMS “Method.” The choice aspect is implicit in GOMS for simple cases,
+              explicit as Selection Rules for complex ones.<br><br>
 
               🟡 <strong>Contextual Alignment</strong> — Handled implicitly in Norman; explicit but optional in GOMS.
             </td>
@@ -179,6 +190,94 @@
     </section>
 
     <section>
+      <h2>Case Study: Toggle Switch Analysis</h2>
+      <p>
+        Analyzing a simple light toggle switch using Norman’s Action Cycle.
+      </p>
+      <ul>
+        <li><strong>Goal:</strong> Turn on the light.</li>
+        <li><strong>Plan:</strong> Use the wall switch.</li>
+        <li><strong>Specify:</strong> Reach for the toggle at eye level.</li>
+        <li><strong>Execute:</strong> Flip the switch upward.</li>
+        <li><strong>Perceive:</strong> Room brightens; switch stays in "up" position.</li>
+        <li><strong>Interpret:</strong> Light is now on.</li>
+        <li><strong>Evaluate:</strong> Goal satisfied.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Case Study: Automatic Syringe Interaction</h2>
+      <p>
+        Applying Norman’s Action Cycle to the use of an automatic syringe (Dix et al., <strong>Chapter 9</strong>).
+      </p>
+      <table border="1">
+        <caption>Interaction analysis of an automatic syringe using Norman’s Stages of Action</caption>
+        <thead>
+          <tr>
+            <th scope="col">Stage</th>
+            <th scope="col">Description (Syringe Example)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Goal</th>
+            <td>Inject a specific amount of medication (e.g., 5ml).</td>
+          </tr>
+          <tr>
+            <th scope="row">Plan</th>
+            <td>Decide to use the plunger to reach the 5ml mark.</td>
+          </tr>
+          <tr>
+            <th scope="row">Specify</th>
+            <td>Locate the 5ml graduation mark on the barrel.</td>
+          </tr>
+          <tr>
+            <th scope="row">Execute</th>
+            <td>Push the plunger until it aligns with the 5ml mark.</td>
+          </tr>
+          <tr>
+            <th scope="row">Perceive</th>
+            <td>Look at the physical position of the plunger relative to the scale.</td>
+          </tr>
+          <tr>
+            <th scope="row">Interpret</th>
+            <td>Determine if the current alignment matches "5ml".</td>
+          </tr>
+          <tr>
+            <th scope="row">Evaluate</th>
+            <td>Decide if the goal is reached or if more movement is needed (closing the gap).</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Case Study: Who Paid Problem (Ambiguity)</h2>
+      <p>
+        Analyzing the "Who Paid Problem" in collaborative or shared interfaces (Dix et al., <strong>Chapter 12, Section
+          12.2.1</strong>).
+      </p>
+      <ul>
+        <li><strong>Context:</strong> Two users interacting with a shared service (e.g., a group bill).</li>
+        <li><strong>The Problem:</strong> The system fails to provide immediate feedback on the state of payment,
+          leading to the "Gulf of Evaluation." Social tension and awkwardness arise when users forget who paid.</li>
+        <li><strong>Norman’s Perspective:</strong> Users cannot <em>Perceive</em> or <em>Interpret</em> if the action
+          was successful, nor <em>Evaluate</em> if the goal ("Pay the Bill") has been achieved.</li>
+        <li><strong>Design Solution (Recognition over Recall):</strong> Provide clear state feedback (e.g., "Paid by
+          [Name]") to close the Gulf of Evaluation.</li>
+        <li><strong>Optimizing with KLM:</strong>
+          <ul>
+            <li>Bad flow: Select group → Enter amount → Add payer → Add participants → Split manually → Confirm (High
+              KLM steps).</li>
+            <li>Good flow: Add expense → Enter amount → Auto-split equally → Done (Low KLM steps).</li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong>Suggested Wireframe Layout:</strong> Clear Goal Support ("Add Expense" at top), Avatar selection for
+        "Who Paid?", and a large green "Confirm" button.</p>
+    </section>
+
+    <section>
       <h2>Quick Note</h2>
       <p>
         This page is included as a conceptual reference for Lab 01. Students should focus on writing clean,
@@ -194,4 +293,5 @@
   </footer>
 
 </body>
+
 </html>
